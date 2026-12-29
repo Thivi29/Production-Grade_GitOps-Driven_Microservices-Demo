@@ -20,37 +20,37 @@ images:
   adservice:
     repository: ghcr.io/thivi29/microservices-demo/adservice
     # Overrides the image tag whose default is the chart appVersion.
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   cartservice:
     repository: ghcr.io/thivi29/microservices-demo/cartservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   checkoutservice:
     repository: ghcr.io/thivi29/microservices-demo/checkoutservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   currencyservice:
     repository: ghcr.io/thivi29/microservices-demo/currencyservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   emailservice:
     repository: ghcr.io/thivi29/microservices-demo/emailservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   frontend:
     repository: ghcr.io/thivi29/microservices-demo/frontend
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   loadgenerator:
     repository: ghcr.io/thivi29/microservices-demo/loadgenerator
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   paymentservice:
     repository: ghcr.io/thivi29/microservices-demo/paymentservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   productcatalogservice:
     repository: ghcr.io/thivi29/microservices-demo/productcatalogservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   recommendationservice:
     repository: ghcr.io/thivi29/microservices-demo/recommendationservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
   shippingservice:
     repository: ghcr.io/thivi29/microservices-demo/shippingservice
-    tag: v0.10.4
+    tag: sha-378b4513c0561ead27874dea424e124dd7025fd6
 
 serviceAccounts:
   # Specifies whether service accounts should be created.
