@@ -8,5 +8,5 @@ spec:
   scheme: internet-facing
   listenerConfigurations:
     - protocolPort: HTTPS:443
-      defaultCertificate:arn:aws:acm:us-east-1:224075521056:certificate/5b948fc4-36fc-485b-9cbe-2045200181b4
+      defaultCertificate: arn:aws:acm:us-east-1:726701726054:certificate/f8acc79e-8262-418b-b61f-8a80a8b0ad6b
  
